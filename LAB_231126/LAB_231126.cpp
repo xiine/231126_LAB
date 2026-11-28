@@ -61,6 +61,97 @@ int main()
     }*/
 
     // Zadanie 9
+    /*string txt, word;
+    cout << "Podaj tekst: ";
+    getline(cin, txt);
+    cout << "Podaj szukane slowo: ";
+    getline(cin, word);
+    if (txt.find(word) != string::npos) {
+        cout << "Slowo znaleziono na pozycji: " << txt.find(word) + 1;
+    }
+    else {
+        cout << "Nie znaleziono podanego slowa";
+    }*/
+
+    // Zadanie 10
+    /*string mail, username, domain;
+    cout << "Podaj mail: ";
+    getline(cin, mail);
+    if (mail.find('@') != string::npos) {
+        cout << "Nazwa uzytkownika: " << mail.substr(0, mail.find('@')) << endl;
+        cout << "Domena: " << mail.substr(mail.find('@') + 1, mail.length());
+    }
+    else {
+        cout << "To nie jest mail";
+    }*/
+
+    // Zadanie 11
+    /*string name, lastName, nameLastName;
+    cout << "Podaj imie: ";
+    cin >> name;
+    cout << "Podaj nazwisko: ";
+    cin >> lastName;
+    nameLastName = name + " " + lastName;
+    cout << "Imie i nazwisko: " << nameLastName << " oraz jego dlugosc: " << nameLastName.length();*/
+
+    // Zadanie 12
+    /*string num_st;
+    int num;
+    cout << "Podaj liczbe: ";
+    cin >> num_st;
+    num = stoi(num_st);
+    cout << "Podana liczba: " << num << ", liczba podwojona: " << num * 2 << ", liczba + 10: " << num + 10;*/
+
+    // Zadanie 13
+    /*string price_str[5];
+    double price;
+    for (int i = 0; i < 5; i++) {
+        cout << "Podaj " << i + 1 << " cene: ";
+        cin >> price_str[i];
+    }
+    price = stod(price_str[0]);
+    cout << "Cena przekonwertowana i nie przekonwertowana: " << price << " " << price_str[0];*/
+
+    // Zadanie 14
+    // cout << stoi("123") << " " << stoi("123abc") << " " << stoi("ąbc123") << " " << stoi("12.5");
+
+    // Zadanie 15
+    /*try {
+        string txt;
+        int num;
+        cout << "Podaj tekst: ";
+        getline(cin, txt);
+        num = stoi(txt);
+        cout << "Przekonwertowana liczba: " << num;
+    } catch (const exception& e) {
+        cout << "Nie udalo sie przekonwertowac tekstu";
+    }*/
+    
+    // Zadanie 16
+    /*try {
+        string txt;
+        int age;
+        cout << "Podaj wiek: ";
+        getline(cin, txt);
+        age = stoi(txt);
+        if (!(age >= 0 && age <= 150)) {
+            cout << "Wiek nie jest z dopuszczalnego zakresu";
+            return 0;
+        }
+        cout << "Twoj wiek to: " << age;
+    }
+    catch (const exception& e) {
+        cout << "Nie udalo sie przekonwertowac tekstu";
+    }*/
+
+    // Zadanie 17
+    string txt;
+    int age;
+    cout << "Podaj imie Nazwisko;wiek: ";
+    getline(cin, txt);
+    // Zadanie 18
+
+
 
     return 0;
 }
