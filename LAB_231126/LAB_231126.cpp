@@ -1,5 +1,7 @@
 #include <iostream>
 #include <string>
+#include <sstream>
+
 using namespace std;
 
 int main()
@@ -145,14 +147,28 @@ int main()
     }*/
 
     // Zadanie 17
-    string txt;
+    /*string txt, name;
     int age;
     cout << "Podaj imie Nazwisko;wiek: ";
     getline(cin, txt);
+    name = txt.substr(0, txt.find(';'));
+    age = stoi(txt.substr(txt.find(';') + 1, txt.length()));
+    if (age >= 0 && age <= 150) cout << "Imie i nazwisko: " << name << ", wiek: " << age;
+    else cout << "Wiek nie jest z przedzialu!";*/
+
     // Zadanie 18
+    /*string txt;
+    getline(cin, txt);
+    stringstream ss(txt);
+    
+    int x, y, z, suma;
+    ss >> x >> y >> z;
+    suma = x + y + z;
 
+    double s;
+    s = suma / 3.0;
 
-
+    cout << "Suma: " << suma << " srednia: " << s;*/
     return 0;
 }
 
